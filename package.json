@@ -32,7 +32,7 @@
     }
   },
   "scripts": {
-    "build": "node init && tsc -p tsconfig.build.json",
+    "build": "tsc -p tsconfig.build.json",
     "check": "tsc --noEmit",
     "test": "vitest run",
     "test:redis": "vitest run test/integration/redis.test.ts",
